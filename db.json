@@ -1,0 +1,405 @@
+{
+    "employees": [
+        {
+            "id": 1,
+            "name": "Vitaliy Zhakun",
+            "age": 50,
+            "gender": "M",
+            "jobDescription": {
+                "summary": "Experienced Mulesoft Integration Developer with a strong background in Java and Spring Boot.",
+                "workplace": "SoftServe Inc",
+                "department": "CoE Integration Platform",
+                "jobTitle": "Mulesoft Integration Developer L1"
+            },
+            "salary": 75000.55,
+            "address": {
+                "city": "Lviv",
+                "state": "Lviv Region",
+                "country": "Ukraine",
+                "zipCode": "79021"
+            },
+            "skills": [
+                {
+                    "name": "Mulesoft Anypoint Studio",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "Mulesoft Anypoint Platform",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "RAML, JSON, XML, XSD",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "Java",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "Spring Boot",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "SQL",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "NoSQL",
+                    "experienceYears": 2
+                },
+                {
+                    "name": "Git",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "Jenkins",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "Python",
+                    "experienceYears": 2
+                },
+                {
+                    "name": "Kubernetes",
+                    "experienceYears": 1
+                },
+                {
+                    "name": "Agile/Scrum",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "CI/CD",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "API-led Connectivity",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "REST, SOAP",
+                    "experienceYears": 5
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "name": "Ravina Kumar",
+            "age": 37,
+            "gender": "F",
+            "jobDescription": {
+                "summary": "Experienced Java Developer with a strong background in Java and Spring Boot.",
+                "workplace": "Ravinfotech Solutions LTD/India",
+                "department": "IT",
+                "jobTitle": "Senior Software Engineer"
+            },
+            "salary": 25500.55,
+            "address": {
+                "city": "Mumbai",
+                "state": "MH",
+                "country": "India",
+                "zipCode": "400001"
+            },
+            "skills": [
+                {
+                    "name": "Java",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "Spring Boot",
+                    "experienceYears": 3
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "name": "Lee Baker",
+            "age": 25,
+            "gender": "M",
+            "jobDescription": {
+                "summary": "JavaScript Developer with a strong background in HTML/CSS.",
+                "workplace": "Cickum Technologies/USA",
+                "department": "IT Delivery II",
+                "jobTitle": "Senior Software Engineer"
+            },
+            "salary": 43700.99,
+            "address": {
+                "city": "New York",
+                "state": "NY",
+                "country": "USA",
+                "zipCode": "960014"
+            },
+            "skills": [
+                {
+                    "name": "JavaScript",
+                    "experienceYears": 7
+                },
+                {
+                    "name": "HTML/CSS/JS",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "React",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "Node.js",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "Express.js",
+                    "experienceYears": 3
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "name": "Camilla Jeux",
+            "age": 27,
+            "gender": "F",
+            "jobDescription": {
+                "summary": "MongoDB Developer with experience in NoSQL, RDBMS and Python.",
+                "workplace": "Conjoint Technologies Inc.",
+                "department": "Data Science",
+                "jobTitle": "Junior DB Engineer"
+            },
+            "salary": 35000.57,
+            "address": {
+                "city": "Paris",
+                "state": "PF",
+                "country": "France",
+                "zipCode": "500687"
+            },
+            "skills": [
+                {
+                    "name": "MongoDB",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "Data Management",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "Python",
+                    "experienceYears": 2
+                },
+                {
+                    "name": "SQL",
+                    "experienceYears": 1
+                },
+                {
+                    "name": "NoSQL",
+                    "experienceYears": 3
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "name": "Josef Karpinski",
+            "age": 45,
+            "gender": "M",
+            "jobDescription": {
+                "summary": "Experienced Python Developer with a strong background in Data Science and Machine learning",
+                "workplace": "Svennson Solutions/Poland",
+                "department": "Data Science",
+                "jobTitle": "Middle Python Engineer"
+            },
+            "salary": 55700.37,
+            "address": {
+                "city": "Warsaw",
+                "state": "PLW",
+                "country": "Poland",
+                "zipCode": "785021"
+            },
+            "skills": [
+                {
+                    "name": "Python",
+                    "experienceYears": 7
+                },
+                {
+                    "name": "ML",
+                    "experienceYears": 6
+                },
+                {
+                    "name": "Data Science",
+                    "experienceYears": 5
+                },
+                {
+                    "name": "Machine Learning",
+                    "experienceYears": 4
+                },
+                {
+                    "name": "LLM",
+                    "experienceYears": 3
+                },
+                {
+                    "name": "GPT",
+                    "experienceYears": 1
+                }
+            ]
+        }
+    ],
+    "departments": [
+        {
+            "id": 1,
+            "name": "IT",
+            "location": "Global"
+        },
+        {
+            "id": 2,
+            "name": "Data Science",
+            "location": "Global"
+        },
+        {
+            "id": 3,
+            "name": "CoE Integration Platform",
+            "location": "Global"
+        }
+    ],
+    "skills": [
+        {
+            "id": 1,
+            "name": "Java"
+        },
+        {
+            "id": 2,
+            "name": "Spring Boot"
+        },
+        {
+            "id": 3,
+            "name": "Mulesoft Anypoint Studio"
+        },
+        {
+            "id": 4,
+            "name": "Mulesoft Anypoint Platform"
+        },
+        {
+            "id": 5,
+            "name": "RAML, JSON, XML, XSD"
+        },
+        {
+            "id": 6,
+            "name": "SQL"
+        },
+        {
+            "id": 7,
+            "name": "NoSQL"
+        },
+        {
+            "id": 8,
+            "name": "Git"
+        },
+        {
+            "id": 9,
+            "name": "Jenkins"
+        },
+        {
+            "id": 10,
+            "name": "Python"
+        },
+        {
+            "id": 11,
+            "name": "Kubernetes"
+        },
+        {
+            "id": 12,
+            "name": "Agile/Scrum"
+        },
+        {
+            "id": 13,
+            "name": "CI/CD"
+        },
+        {
+            "id": 14,
+            "name": "API-led Connectivity"
+        },
+        {
+            "id": 15,
+            "name": "REST, SOAP"
+        },
+        {
+            "id": 16,
+            "name": "JavaScript"
+        },
+        {
+            "id": 17,
+            "name": "HTML/CSS/JS"
+        },
+        {
+            "id": 18,
+            "name": "React"
+        },
+        {
+            "id": 19,
+            "name": "Node.js"
+        },
+        {
+            "id": 20,
+            "name": "Express.js"
+        },
+        {
+            "id": 21,
+            "name": "MongoDB"
+        },
+        {
+            "id": 22,
+            "name": "Data Management"
+        },
+        {
+            "id": 23,
+            "name": "ML"
+        },
+        {
+            "id": 24,
+            "name": "Data Science"
+        },
+        {
+            "id": 25,
+            "name": "Machine Learning"
+        }
+    ],
+    "jobTitles": [
+        {
+            "id": 1,
+            "title": "Mulesoft Integration Developer L1"
+        },
+        {
+            "id": 2,
+            "title": "Senior Software Engineer"
+        },
+        {
+            "id": 3,
+            "title": "Junior DB Engineer"
+        },
+        {
+            "id": 4,
+            "title": "Middle Python Engineer"
+        }
+    ],
+    "posts": [
+        {
+            "id": "1",
+            "title": "a title",
+            "views": 100
+        },
+        {
+            "id": "2",
+            "title": "another title",
+            "views": 200
+        }
+    ],
+    "comments": [
+        {
+            "id": "1",
+            "text": "a comment about post 1",
+            "postId": "1"
+        },
+        {
+            "id": "2",
+            "text": "another comment about post 1",
+            "postId": "1"
+        }
+    ],
+    "profile": {
+        "name": "vizarce"
+    }
+}
